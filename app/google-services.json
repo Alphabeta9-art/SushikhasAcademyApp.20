@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "719401769275",
+    "project_id": "sushikshaacademyproject",
+    "storage_bucket": "sushikshaacademyproject.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:719401769275:android:988dbb2481923a6998bf1e",
+        "android_client_info": {
+          "package_name": "com.example.sushikhasacademyapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "719401769275-14nr0fglhcjp7l33tupvs12jbpf5i62u.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-rjGH6oJBKIBigqj2jMuwhikx-YhtrMo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "719401769275-14nr0fglhcjp7l33tupvs12jbpf5i62u.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

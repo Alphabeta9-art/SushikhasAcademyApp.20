@@ -1,0 +1,20 @@
+{
+  "name": "sushikhas-academy-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Firebase SQL Connect configuration and scripts for Sushiksha English Academy App",
+  "scripts": {
+    "firebase": "firebase",
+    "dataconnect:compile": "firebase dataconnect:compile",
+    "dataconnect:sdk:generate": "firebase dataconnect:sdk:generate",
+    "dataconnect:sdk:generate:watch": "firebase dataconnect:sdk:generate --watch",
+    "emulators:start": "firebase emulators:start --only dataconnect",
+    "deploy": "firebase deploy --only dataconnect"
+  },
+  "devDependencies": {
+    "firebase-tools": "^13.31.0"
+  },
+  "dependencies": {
+    "firebase-admin": "^14.5.1"
+  }
+}
